@@ -1,14 +1,17 @@
+import React from "react";
+import Header from "./component/Header";
+import AppRoutes from "./Routes/AppRoutes";
+import About from "./Pages/About";
 
-import Herro from "./component/Herro"
-import Section2 from "./component/Section2"
-
-
-function App(){
-  return <>
-  <Herro/>
-  <Section2/>
-  </>
-  
-
+function App() {
+  return (
+    <>
+    
+    
+      {/* <Header /> */}
+      <AppRoutes />
+    </>
+  );
 }
-export default App
+
+export default App;
